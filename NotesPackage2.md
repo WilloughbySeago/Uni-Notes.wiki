@@ -3,7 +3,7 @@ After second year I had created [NotesPackage](https://github.com/WilloughbySeag
 It was not well thought out, there was no explanation of why any package/command was included, and I didn't like the way certain things were implemented.
 I decided it would be best to start again and created `NotesPackage2.sty` which can be found [here](https://github.com/WilloughbySeago/Uni-Notes/tree/main/NotesPackage/NotesPackage2).
 
-At the same time I started using [TexStudio](https://www.texstudio.org/) to write my LaTeX and this has auto-completion.
+At the same time I started using [TeXstudio](https://www.texstudio.org/) to write my LaTeX and this has auto-completion.
 You just need to provide a `.cwl` file, which I did [here](https://github.com/WilloughbySeago/Uni-Notes/tree/main/NotesPackage/NotesPackage2).
 
 # What is in This Package?
