@@ -1,1 +1,0 @@
-Physics 1A is a course I took in first year.
