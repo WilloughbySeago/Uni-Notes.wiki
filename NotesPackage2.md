@@ -124,12 +124,12 @@ and
 ```latex
 \begin{definition}[Group]
     A group is a set along with a binary operation such that
-    \begin{enumerate}
+    \begin{itemize}
         \item The set is closed under the binary operation
         \item The operation is associative
         \item The set contains an identity
         \item Every element in the set has an inverse in the set
-    \end{enumerate}
+    \end{itemize}
 \end{definition}
 ```
 
