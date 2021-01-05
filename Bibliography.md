@@ -1,29 +1,29 @@
 The textbooks that I have used, and where they have been useful.
 
 ### A Concise Introduction To Pure Mathematics [1]
-This was the course textbook for proofs and problem solving (year 1 optional course).
-I have also referenced it explicitly in the statistics part of the Fourier analysis and statistics course (year 3), since it contains some proofs of counting procedures (such as the binomial coefficeints).
+This was the course textbook for [proofs and problem solving](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-1/Optional-Courses/PPS).
+I have also referenced it explicitly in the [statistics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Fourier-Analysis-and-Statistics/Statistics) part of the [Fourier analysis and statistics course](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Fourier-Analysis-and-Statistics), since it contains some proofs of counting procedures (such as the binomial coefficients).
 
 ### Introduction to Electrodynamics [2]
-This was the course textbook for electromagnetism (year 3).
+This was the course textbook for [electromagnetism](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Electromagnetism).
 
 ### Numerical Recipes [3]
-This was the course textbook for numerical recipes.
+This was the course textbook for [numerical recipes](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Numerical-Recipes).
 
 ### Mathematical Methods for Physics and Engineering [4]
 This was the recommended textbook for the second year maths courses: 
-* linear algebra and several variable calculus,
-* dynamics and vector calculus.
+* [linear algebra and several variable calculus](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-2/LASVC),
+* [dynamics and vector calculus](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-2/Dynamics-and-Vector-Calculus).
 
 ### Principles of Physics [5]
 This was the recommended textbook for first and second year physics courses:
-* physics 1A,
-* physics 1B,
-* modern physics,
-* physics of fields and matter.
+* [physics 1A](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-1/Physics-1A),
+* [physics 1B](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-1/Physics-1B),
+* [modern physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-2/Modern-Physics),
+* [physics of fields and matter](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-2/Physics-of-Fields-and-Matter).
 
 ### Finn's Thermal Physics [6]
-This was the course textbook for the thermal physics course.
+This was the course textbook for the [thermal physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Thermal-Physics) course.
 
 
 ## References
