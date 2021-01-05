@@ -1,1 +1,0 @@
-Numerical recipes is a course I took in third year.
