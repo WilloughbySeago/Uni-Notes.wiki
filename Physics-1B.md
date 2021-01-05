@@ -1,1 +1,0 @@
-Physics 1B is a course I took in first year.
