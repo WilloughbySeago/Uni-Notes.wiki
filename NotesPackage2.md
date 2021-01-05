@@ -10,7 +10,7 @@ You just need to provide a `.cwl` file, which I did [here](https://github.com/Wi
 This is accurate as of 05/01/2021.
 ## Other Packages
 * amsmath (lots of maths symbols)
-* amsthm (theorem environments, see later section for details)
+* amsthm (theorem environments, see [here](https://github.com/WilloughbySeago/Uni-Notes/wiki/NotesPackage2#amsthm) for details)
 * amssymb (more maths symbols)
 * tikz (drawing)
 * graphicx (importing images)
@@ -23,9 +23,9 @@ This is accurate as of 05/01/2021.
 * bm (bold, but not upright, used for vectors)
 * csquotes (provides the environment `displayquote`)
 * caption (specifically used to automatically centre captions)
-* fancyhdr (used to set up the header and footer, see later section for details)
-* tocloft (used to set up table of contents, see later section for details)
-* titlesec (used for titles, see later section for details)
+* fancyhdr (used to set up the header and footer, see [here](https://github.com/WilloughbySeago/Uni-Notes/wiki/NotesPackage2#page-style) for details)
+* tocloft (used to set up table of contents)
+* titlesec (used for titles)
 * parskip (used to remove the indent that happens at the start of a paragraph and instead add in some vertical space between paragraphs)
 * geometry (specifically used to set margins to 1in by default)
 * placeins (specifically used to force all figures to appear before the next section)
