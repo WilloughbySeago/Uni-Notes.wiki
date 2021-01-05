@@ -1,1 +1,0 @@
-Linear algebra and several variable calculus (LASVC) is a course I took in second year.
