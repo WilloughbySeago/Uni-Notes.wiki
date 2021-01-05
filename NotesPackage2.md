@@ -35,6 +35,8 @@ This is accurate as of 05/01/2021.
 * hyperref (creates hyperlinks in appropriate places)
 * glossaries (allows for creation of glossaries, specifically for a list of acronyms)
 
+More details can be found on the individual workings of each of these packages from [CTAN](https://www.ctan.org/)
+
 ## Commands
 ###### Defining Words
 * `\notespackage` prints the version that is being used.
@@ -99,7 +101,7 @@ For example, `\dvat[2]{y}{x}` will print inline the second derivative of `y` wit
 * `\operator{arg}` equivalent to `\hat{arg}`
 
 ## amsthm
-The ansthm package adds new environments, the ones that are set up in this package are
+The [ansthm](https://www.ctan.org/pkg/amsthm) package adds new environments, the ones that are set up in this package are
 * theorem
 * lemma
 * corollary
