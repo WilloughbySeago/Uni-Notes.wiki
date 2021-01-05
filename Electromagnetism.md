@@ -1,1 +1,0 @@
-Electromagnetism is a course that I took in third year.
