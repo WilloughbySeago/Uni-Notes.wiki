@@ -25,6 +25,10 @@ This was the recommended textbook for first and second year physics courses:
 ### Finn's Thermal Physics [6]
 This was the course textbook for the [thermal physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Thermal-Physics) course.
 
+### Quantum Mechanics and Path Integrals
+This was one of the course textbooks for the [quantum theory](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Quantum-Theory) course.
+It was also a source of several exercises in the tutorials.
+
 
 ## References
 1. Liebeck, M. _A Concise Introduction To Pure Mathematics_, fourth edition (CRC Press, Boca Raton, 2016)
@@ -33,3 +37,4 @@ This was the course textbook for the [thermal physics](https://github.com/Willou
 4. Riley, K. F. et al. _Mathematical Methods for Physics and Engineering_, third edition (Cambridge University Press, Cambridge, 2006)
 5. Halliday, D. _Principles of Physics_, tenth edition (Wiley, Hoboken, 2014)
 6. Rex, A. _Finn's Thermal Physics_, third edition (CRC Press, Boca Raton, 2017)
+Feynman, R. P. et al. _Quantum Mechanics and Path Integrals_, emended edition(Dover Publications, Mineloa, 2010)
