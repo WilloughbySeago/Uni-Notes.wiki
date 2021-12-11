@@ -25,10 +25,15 @@ This was the recommended textbook for first and second year physics courses:
 ### Finn's Thermal Physics [6]
 This was the course textbook for the [thermal physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-3/Thermal-Physics) course.
 
-### Quantum Mechanics and Path Integrals
+### Quantum Mechanics and Path Integrals [7]
 This was one of the course textbooks for the [quantum theory](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Quantum-Theory) course.
 It was also a source of several exercises in the tutorials.
 
+### Introduction to Solid state Physics [8]
+This was the course textbook for the [introduction to condensed matter physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Introduction-to-Condensed-Matter-Physics) course.
+
+### Modern Particle Physics [9]
+This was one of the recommended textbooks for the particle physics part of the [relativity, nuclear, and particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics) course.
 
 ## References
 1. Liebeck, M. _A Concise Introduction To Pure Mathematics_, fourth edition (CRC Press, Boca Raton, 2016)
@@ -37,4 +42,6 @@ It was also a source of several exercises in the tutorials.
 4. Riley, K. F. et al. _Mathematical Methods for Physics and Engineering_, third edition (Cambridge University Press, Cambridge, 2006)
 5. Halliday, D. _Principles of Physics_, tenth edition (Wiley, Hoboken, 2014)
 6. Rex, A. _Finn's Thermal Physics_, third edition (CRC Press, Boca Raton, 2017)
-Feynman, R. P. et al. _Quantum Mechanics and Path Integrals_, emended edition(Dover Publications, Mineloa, 2010)
+7. Feynman, R. P. et al. _Quantum Mechanics and Path Integrals_, emended edition(Dover Publications, Mineloa, 2010)
+8. Kitel, C. _Introduction to Solid State Physics_, Global edition (Wiley, Hoboken, 2018)
+9. Tomson, M. _Modern Particle Physics_, First edition (Cambridge University Press, Cambridge, 2013)
