@@ -33,7 +33,7 @@ It was also a source of several exercises in the tutorials.
 This was the course textbook for the [introduction to condensed matter physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Introduction-to-Condensed-Matter-Physics) course.
 
 ### Modern Particle Physics [9]
-This was one of the recommended textbooks for the particle physics part of the [relativity, nuclear, and particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics) course.
+This was one of the recommended textbooks for the [particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics/Particle-Physics) part of the [relativity, nuclear, and particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics) course.
 
 ## References
 1. Liebeck, M. _A Concise Introduction To Pure Mathematics_, fourth edition (CRC Press, Boca Raton, 2016)
