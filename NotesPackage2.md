@@ -101,7 +101,7 @@ For example, `\dvat[2]{y}{x}` will print inline the second derivative of `y` wit
 * `\operator{arg}` equivalent to `\hat{arg}`
 
 ## amsthm
-The [ansthm](https://www.ctan.org/pkg/amsthm) package adds new environments, the ones that are set up in this package are
+The [amsthm](https://www.ctan.org/pkg/amsthm) package adds new environments, the ones that are set up in this package are
 * theorem
 * lemma
 * corollary
