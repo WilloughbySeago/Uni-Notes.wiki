@@ -35,6 +35,15 @@ This was the course textbook for the [introduction to condensed matter physics](
 ### Modern Particle Physics [9]
 This was one of the recommended textbooks for the [particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics/Particle-Physics) part of the [relativity, nuclear, and particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-4/Relativity-Nuclear-and-Particle-Physics) course.
 
+### Symmetries, Particles, and Fields [10]
+This was the recommended textbook for the [symmetries of particles and fields](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-5/Symmetries-of-Particles-and-Fields) course.
+
+### An Introduction to Quantum Field Theory [11]
+This was one of the recommended textbooks for the [quantum field theory](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-5/Quantum-Field-Theory) and [gauge theories in particle physics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-5/gauge-theories) courses.
+
+### Categories for Quantum Theory [12]
+This was the course textbook for the [categories and quantum informatics](https://github.com/WilloughbySeago/Uni-Notes/tree/main/year-5/categories) course and was written by the lecturer.
+
 ## References
 1. Liebeck, M. _A Concise Introduction To Pure Mathematics_, fourth edition (CRC Press, Boca Raton, 2016)
 2. Griffiths, D. J. _Introduction to Electrodynamics_, fourth edition (Cambridge University Press, Cambridge, 2017)
@@ -45,3 +54,6 @@ This was one of the recommended textbooks for the [particle physics](https://git
 7. Feynman, R. P. et al. _Quantum Mechanics and Path Integrals_, emended edition(Dover Publications, Mineloa, 2010)
 8. Kitel, C. _Introduction to Solid State Physics_, Global edition (Wiley, Hoboken, 2018)
 9. Tomson, M. _Modern Particle Physics_, First edition (Cambridge University Press, Cambridge, 2013)
+10. Allanach, B. _Symmetries, Particles, and Fields_, (Museum of Wrong, Cambridge, 2022)
+11. Peskin, M. et al. _An Introduction to Quantum Field Theory_, (CRC Press, Boca Raton, 1995)
+12. Heunen, C. et al. _Categories for Quantum Theory_, (Oxford University Press, Oxford, 2019)
