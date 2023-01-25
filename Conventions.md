@@ -5,6 +5,7 @@ Vectors are denoted in one of three ways, in everyday use vectors are bold, but 
 In quantum mechanics state vectors are denoted with bras and kets.
 The magnitude of a vector quantity is either denoted with absolute value bars or simply with the same letter but not bold.
 In relativity four-vectors are written without special typesetting, although often with an index which distinguishes them from scalar quantities.
+In pure maths contexts, such as either of the symmetries courses or the categories course, vectors are written with no special typesetting.
 
 #### Matrices
 Matrices are typically denoted by capital letters.
